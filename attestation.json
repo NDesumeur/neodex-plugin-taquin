@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.taquin",
   "repo": "NDesumeur/neodex-plugin-taquin",
-  "version": "1.4.0",
-  "sha256": "6e32b561a3efe68944bf063c3c93b11a877c5268e3509f28b32e1bdf3c1d5915",
-  "approvedAt": "2026-11-25T17:16:46.362Z",
+  "version": "1.4.1",
+  "sha256": "c003950ccba69e1ceee418da32f3c85de7a7747b60647dfb5a4fc2adfe7257df",
+  "approvedAt": "2026-12-03T13:21:55.806Z",
   "neobase": ">=4.0.0",
-  "signature": "5qnD0ZugqqrS/CMlaLBgT9bw8e7eWFdR2/AkJX5P6XAW2Jc9G1UTY7vN1SxY1kLK3ywLRfewEP3802o7+eigDQ=="
+  "signature": "TOip80iSzo3WMiFUJynd1o3Ln2AavomKZjHYBiIxVlTLtg8akbIRfJk+VWzF3K36lni4TuIe8TXwWDA3AcZHCQ=="
 }
