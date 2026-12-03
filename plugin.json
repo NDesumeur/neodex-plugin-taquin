@@ -1,7 +1,7 @@
 {
   "id": "neodex.taquin",
   "name": "Taquin",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "author": "NDesumeur",
   "description": "Le jeu de pièces à faire glisser, de 3 × 3 à 8 × 8 : remets dans l'ordre des chiffres, ton fond d'écran NeoDex ou ta propre image, à la souris (une ligne entière glisse d'un clic) ou aux flèches. Grilles toujours solubles, modèle visible en maintenant un bouton, numéros sur l'image en option ; record de coups et de temps pour chaque taille. Nouveau style pixel art, plateau à la taille de la fenêtre et sept images toutes prêtes en pixel art (paysages et animaux). Les moyennes de 5 et de 12 comme en compétition.",
   "icon": "icon.png",
@@ -99,7 +99,8 @@
       "id": "temps4",
       "nom": "4 × 4 (temps)",
       "sens": "bas",
-      "format": "temps"
+      "format": "temps",
+      "mondial": true
     },
     {
       "id": "coups5",
@@ -111,7 +112,8 @@
       "id": "temps5",
       "nom": "5 × 5 (temps)",
       "sens": "bas",
-      "format": "temps"
+      "format": "temps",
+      "mondial": true
     }
   ]
 }
